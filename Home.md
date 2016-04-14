@@ -1,3 +1,2 @@
-![Image](/Users/Niral/Desktop/1.png)Welcome to the tweeter.
+![Image](/1.png)Welcome to the tweeter.
 
-)
